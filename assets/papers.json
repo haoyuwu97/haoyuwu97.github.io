@@ -1,0 +1,194 @@
+[
+  {
+    "id": "ml-tg-sbr-2026",
+    "year": 2026,
+    "title": "Machine Learning-Driven Prediction of the Glass Transition Temperature of Styrene-Butadiene Rubber",
+    "authors": "Zhanglei Wang, Shuo Yan, Jingyu Gao, Haoyu Wu, Baili Wang, Xiuying Zhao, Shikai Hu",
+    "venue": "Computers, Materials & Continua",
+    "citation": "87(1), Article 17",
+    "doi": "10.32604/cmc.2025.075667",
+    "url": "https://doi.org/10.32604/cmc.2025.075667",
+    "tags": [
+      "Machine learning",
+      "Glass transition",
+      "Styrene-butadiene rubber",
+      "Prediction"
+    ]
+  },
+  {
+    "id": "vitrimer-topological-transition-2024",
+    "year": 2024,
+    "title": "Molecular Insights into the Topological Transition, Fracture, and Self-Healing Behavior of Vitrimer Composites with Exchangeable Interfaces",
+    "authors": "Ruibin Ma, Haoyu Wu, Chenlong Li, Xiuying Zhao, Xiaolin Li, Liqun Zhang, Yangyang Gao",
+    "venue": "Macromolecules",
+    "citation": "57(20), 9725–9736",
+    "doi": "10.1021/acs.macromol.4c01541",
+    "url": "https://doi.org/10.1021/acs.macromol.4c01541",
+    "tags": [
+      "Vitrimers",
+      "Self-healing",
+      "Fracture",
+      "Exchangeable interfaces"
+    ]
+  },
+  {
+    "id": "multichannel-flexible-pulse-array-2023",
+    "year": 2023,
+    "title": "Multichannel Flexible Pulse Perception Array for Intelligent Disease Diagnosis System",
+    "authors": "Tiezhu Liu, Guang-yang Gou, Fupeng Gao, Pan Yao, Haoyu Wu, Yusen Guo, Minghui Yin, Jie Yang, Tiancai Wen, Ming Zhao, Tong Li, Gang Chen, Jianhai Sun, Tianjun Ma, Jianqun Cheng, Zhimei Qi, Jiamin Chen, Junbo Wang, Mengdi Han, Zhen Fang, Yangyang Gao, Chunxiu Liu, Ning Xue",
+    "venue": "ACS Nano",
+    "citation": "17(6), 5673–5685",
+    "doi": "10.1021/acsnano.2c11897",
+    "url": "https://doi.org/10.1021/acsnano.2c11897",
+    "tags": [
+      "Flexible electronics",
+      "Nanocomposites",
+      "Molecular modeling",
+      "Machine learning"
+    ]
+  },
+  {
+    "id": "glass-transition-polyisoprene-pressure-2022",
+    "year": 2022,
+    "title": "Structure and dynamics behavior during the glass transition of the polyisoprene in the presence of pressure: A molecular dynamics simulation",
+    "authors": "Wei Sun, Haoyu Wu, Yanlong Luo, Bin Li, Lixin Mao, Xiuying Zhao, Liqun Zhang, Yangyang Gao",
+    "venue": "Polymer",
+    "citation": "238, 124433",
+    "doi": "10.1016/j.polymer.2021.124433",
+    "url": "https://doi.org/10.1016/j.polymer.2021.124433",
+    "tags": [
+      "Glass transition",
+      "Polyisoprene",
+      "Pressure effects",
+      "Molecular dynamics"
+    ]
+  },
+  {
+    "id": "shape-size-viscoelasticity-2022",
+    "year": 2022,
+    "title": "Effect of shape and size of nanofillers on the viscoelasticity of polymer nanocomposites",
+    "authors": "Dandan Luo, Haoyu Wu, Haoxiang Li, Wenfeng Zhang, Liqun Zhang, Yangyang Gao",
+    "venue": "Polymer",
+    "citation": "246, 124750",
+    "doi": "10.1016/j.polymer.2022.124750",
+    "url": "https://doi.org/10.1016/j.polymer.2022.124750",
+    "tags": [
+      "Viscoelasticity",
+      "Nanofillers",
+      "Filler geometry",
+      "Polymer nanocomposites"
+    ]
+  },
+  {
+    "id": "nanorods-nanospheres-2022",
+    "year": 2022,
+    "title": "Manipulating the percolated network of nanorods in polymer matrix by adding non-conductive nanospheres: A molecular dynamics simulation",
+    "authors": "Haoyu Wu, Ruibin Ma, Yimin Wang, Xiuying Zhao, Liqun Zhang, Yangyang Gao",
+    "venue": "Composites Science and Technology",
+    "citation": "229, 109694",
+    "doi": "10.1016/j.compscitech.2022.109694",
+    "url": "https://doi.org/10.1016/j.compscitech.2022.109694",
+    "tags": [
+      "Nanorods",
+      "Nanospheres",
+      "Percolated networks",
+      "Molecular dynamics"
+    ]
+  },
+  {
+    "id": "mixed-nanoparticles-percolated-network-2021",
+    "year": 2021,
+    "title": "Percolated Network of Mixed Nanoparticles with Different Sizes in Polymer Nanocomposites: A Coarse-Grained Molecular Dynamics Simulation",
+    "authors": "Xiuying Zhao, Yun Nie, Haoxiang Li, Haoyu Wu, Yangyang Gao, Liqun Zhang",
+    "venue": "Materials",
+    "citation": "14(12), 3301",
+    "doi": "10.3390/ma14123301",
+    "url": "https://doi.org/10.3390/ma14123301",
+    "tags": [
+      "Coarse-grained MD",
+      "Percolation",
+      "Mixed fillers",
+      "Nanocomposites"
+    ]
+  },
+  {
+    "id": "rheological-mechanism-spherical-np-2021",
+    "year": 2021,
+    "title": "Rheological mechanism of polymer nanocomposites filled with spherical nanoparticles: Insight from molecular dynamics simulation",
+    "authors": "Haoxiang Li, Haoyu Wu, Wenfeng Zhang, Xiuying Zhao, Liqun Zhang, Yangyang Gao",
+    "venue": "Polymer",
+    "citation": "231, 124129",
+    "doi": "10.1016/j.polymer.2021.124129",
+    "url": "https://doi.org/10.1016/j.polymer.2021.124129",
+    "tags": [
+      "Rheology",
+      "Spherical nanoparticles",
+      "Nanocomposites",
+      "Molecular dynamics"
+    ]
+  },
+  {
+    "id": "thermal-conductivity-hbn-pdms-2021",
+    "year": 2021,
+    "title": "Influence of Surface Defects on the Thermal Conductivity of Hexagonal Boron Nitride/Poly(dimethylsiloxane) Nanocomposites: A Molecular Dynamics Simulation",
+    "authors": "Wenfeng Zhang, Haoxiang Li, Hanyu Jiang, Haoyu Wu, Yonglai Lu, Xiuying Zhao, Li Liu, Yangyang Gao, Liqun Zhang",
+    "venue": "Langmuir",
+    "citation": "37(41), 12038–12048",
+    "doi": "10.1021/acs.langmuir.1c01697",
+    "url": "https://doi.org/10.1021/acs.langmuir.1c01697",
+    "tags": [
+      "Thermal transport",
+      "Boron nitride",
+      "PDMS",
+      "Molecular dynamics"
+    ]
+  },
+  {
+    "id": "percolation-polydisperse-nanorods-2020",
+    "year": 2020,
+    "title": "Percolation of polydisperse nanorods in polymer nanocomposites: Insights from molecular dynamics simulation",
+    "authors": "Haoyu Wu, Haoxiang Li, Wenfeng Zhang, Fanzhu Li, Bin Li, Yangyang Gao, Xiuying Zhao, Liqun Zhang",
+    "venue": "Composites Science and Technology",
+    "citation": "196, 108208",
+    "doi": "10.1016/j.compscitech.2020.108208",
+    "url": "https://doi.org/10.1016/j.compscitech.2020.108208",
+    "tags": [
+      "Percolation",
+      "Nanorods",
+      "Polymer nanocomposites",
+      "Molecular dynamics"
+    ]
+  },
+  {
+    "id": "double-interpenetrated-fracture-2020",
+    "year": 2020,
+    "title": "Molecular dynamics simulation of fracture mechanism in the double interpenetrated cross-linked polymer",
+    "authors": "Haoxiang Li, Haoyu Wu, Bin Li, Yangyang Gao, Xiuying Zhao, Liqun Zhang",
+    "venue": "Polymer",
+    "citation": "199, 122571",
+    "doi": "10.1016/j.polymer.2020.122571",
+    "url": "https://doi.org/10.1016/j.polymer.2020.122571",
+    "tags": [
+      "Fracture",
+      "Double networks",
+      "Cross-linked polymers",
+      "Molecular dynamics"
+    ]
+  },
+  {
+    "id": "fracture-crosslinking-points-2020",
+    "year": 2020,
+    "title": "Improving the fracture property of polymer nanocomposites by employing nanoparticles as cross-linking points",
+    "authors": "Guangyao Mu, Haoxiang Li, Wei Sun, Haoyu Wu, Yanlong Luo, Yangyang Gao, Xiuying Zhao, Liqun Zhang",
+    "venue": "Engineering Fracture Mechanics",
+    "citation": "237, 107229",
+    "doi": "10.1016/j.engfracmech.2020.107229",
+    "url": "https://doi.org/10.1016/j.engfracmech.2020.107229",
+    "tags": [
+      "Fracture",
+      "Grafted nanoparticles",
+      "Reinforcement",
+      "Polymer nanocomposites"
+    ]
+  }
+]

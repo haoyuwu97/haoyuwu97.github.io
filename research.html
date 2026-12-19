@@ -1,92 +1,113 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Research | Haoyu Wu</title>
-  <meta name="description" content="Research program in OMIEC/OECT electrochemical hysteresis, vitrimer and polymer physics theory, and scientific computing software for molecular simulation." />
-  <meta name="theme-color" content="#0f1720" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Research | Haoyu Wu" />
-  <meta property="og:description" content="Research program in OMIEC/OECT electrochemical hysteresis, vitrimer and polymer physics theory, and scientific computing software for molecular simulation." />
-  <meta property="og:image" content="https://haoyuwu97.github.io/assets/img/og-cover.png" />
-  <meta property="og:url" content="https://haoyuwu97.github.io/research.html" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Research | Haoyu Wu" />
-  <meta name="twitter:description" content="Research program in OMIEC/OECT electrochemical hysteresis, vitrimer and polymer physics theory, and scientific computing software for molecular simulation." />
-  <meta name="twitter:image" content="https://haoyuwu97.github.io/assets/img/og-cover.png" />
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <script>
-    (() => {
-      const key = 'haoyu-theme-mode';
-      let mode = 'auto';
-      try { mode = localStorage.getItem(key) || 'auto'; } catch {}
-      const hour = new Date().getHours();
-      const effective = mode === 'auto' ? (hour >= 7 && hour < 18 ? 'light' : 'dark') : mode;
-      document.documentElement.dataset.themeMode = mode;
-      document.documentElement.dataset.theme = effective;
-      document.documentElement.style.colorScheme = effective;
-    })();
-  </script>
-  <link rel="stylesheet" href="assets/css/main.css" />
-  <link rel="stylesheet" href="assets/css/academic-refresh.css?v=20260428-v7" />
-</head>
-<body class="subpage subpage-research academic-page research-academic-page">
-  <canvas id="bg-canvas" class="bg-canvas" aria-hidden="true"></canvas>
-  <div class="site-shell">
-    <div class="topbar-wrap">
-    <header class="container topbar">
-      <a class="brand" href="index.html" aria-label="Haoyu Wu home page">
-        <span class="brand-mark" aria-hidden="true">HW</span>
-        <span class="brand-copy">
-          <span class="brand-title">Haoyu Wu</span>
-          <span class="brand-subtitle">Molecular simulation · polymer physics · scientific software</span>
-        </span>
-      </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a class="nav-link" data-nav="home" href="index.html">Overview</a>
-        <a class="nav-link" data-nav="research" href="research.html">Research</a>
-        <a class="nav-link" data-nav="publications" href="publications.html">Publications</a>
-        <a class="nav-link" data-nav="wiki" href="wiki.html">Research Wiki</a>
-        <a class="nav-link" data-nav="leisure" href="leisure.html">Literature Graph</a>
-        <button id="theme-toggle" class="nav-link theme-toggle" type="button" aria-label="Switch theme">
-          <span data-theme-icon aria-hidden="true">◐</span>
-          <span data-theme-label>Auto</span>
-        </button>
-      </nav>
-    </header>
-  </div>
-    <main class="site-main">
-      <section class="section research-direct-section research-direct-section-v4">
-        <div class="container">
-          <header class="research-minimal-head" aria-label="Research program summary">
-            <div>
-              <span class="kicker">Research Program</span>
-              <h1>Current and Previous Projects</h1>
-            </div>
-            <p id="research-intro" hidden></p>
-            <div class="research-mini-stats" aria-label="Research structure">
-              <span><strong>3</strong> current projects</span>
-              <span><strong>6</strong> previous projects</span>
-            </div>
-          </header>
-
-          <div id="research-directions" class="research-main-stack-v4"></div>
-
-          <section class="glass-card academic-card research-foundations-v4" data-reveal>
-            <div class="research-foundations-head-v4">
-              <div>
-                <span class="kicker">Previous projects</span>
-                <h2 class="section-title">Molecular Dynamics Simulation of Polymer Nanocomposites</h2>
-              </div>
-            </div>
-            <div id="research-archive-list" class="research-foundation-grid-v4"></div>
-          </section>
-        </div>
-      </section>
-    </main>
-  </div>
-  <script src="assets/js/theme.js"></script>
-  <script type="module" src="assets/js/research.js?v=20260428-v7"></script>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research | Haoyu Wu</title><meta name="description" content="Ion motion in OECTs, bond exchange in vitrimers and filler percolation in nanocomposites.">
+<meta property="og:title" content="Research | Haoyu Wu"><meta property="og:description" content="Ion motion in OECTs, bond exchange in vitrimers and filler percolation in nanocomposites."><meta property="og:type" content="website">
+<script defer src="assets/model.js"></script><link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>try{if(localStorage.getItem("haoyu-theme-mode")==="dark")document.documentElement.dataset.theme="dark"}catch{}</script>
+<link rel="stylesheet" href="assets/main.css"><script defer src="assets/main.js"></script><script type="module" src="assets/background.js"></script></head>
+<body><canvas id="bg-canvas" data-page="research" aria-hidden="true"></canvas><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="logo" href="index.html" aria-label="Haoyu Wu, home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 78 45" width="78" height="45" fill="currentColor"><path d="M1 6h15v1.5c-4 .4-4.4 1-4.4 4.6v9.1h15v-9.1c0-3.6-.5-4.2-4.4-4.6V6h22.7v1.5c-3.8.4-3.8 1.1-2.8 4.4l6.1 18.8L54 14l-.9-2.6c-.8-2.5-1.5-3.5-4.1-3.9V6h13.3v1.5c-3.8.3-4.1 1.2-3.2 4.3l6 18.6L71 11.9c.8-2.8.1-4-3.8-4.4V6h10.5v1.5c-2.7.5-3.6 1.5-4.6 4.4L64 39.5h-1.8l-7-21.6-7.6 21.6h-1.8L36 11.4c-1.4-3.7-3.6-3.5-3.6.6v21c0 3.4.6 4 4.3 4.4V39H22.2v-1.6c3.9-.4 4.4-1 4.4-4.5v-9.4h-15v9.4c0 3.6.5 4.1 4.4 4.5V39H1v-1.6c4-.4 4.7-1 4.7-4.5V12.1c0-3.7-.7-4.2-4.7-4.6Z"/></svg></a><nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="research.html" aria-current="page">Research</a><a href="publications.html">Publications</a><a href="conferences.html">Conferences</a><a href="wiki.html">Software</a><a href="about.html">About</a></nav><div class="utilities"><button id="motion" class="plain" aria-label="Pause background motion" title="Pause background motion" hidden><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14M16 5v14"/></svg><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4l13 8-13 8Z"/></svg></button><button id="theme" class="plain" aria-label="Switch to dark mode" title="Switch color theme"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.7 14.5A9 9 0 1 1 9.5 3.3a7.6 7.6 0 0 0 11.2 11.2Z"/></svg><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 12a5 5 0 1 1 10 0 5 5 0 1 1-10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5M18.5 5.5 20 4"/></svg></button><a class="contact" href="about.html#contact-info" data-contact><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5h16q2 0 2 2v11q0 2-2 2H4q-2 0-2-2v-11q0-2 2-2ZM3 6l9 7 9-7"/></svg>Contact</a><button id="hamburger" aria-expanded="false" aria-label="Menu" aria-controls="nav" class="plain"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h20M2 12h20M2 18h20"/></svg><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button></div></div></header><main id="main"><div class="wrap"><div class="intro"><h1>Research</h1><p>How does the history of a polymer change what it can carry, how it moves and how it packs?</p><div class="links"><a href="#transport">Mixed conduction</a><a href="#networks">Dynamic networks</a><a href="#nanocomposites">Crystallization</a><a href="#percolation">Percolation</a></div></div>
+    <article id="transport" class="project"><div class="project-side"><h2>Mixed conduction</h2><div class="section-figure">
+    <button class="scan" data-gallery="films" aria-label="Compare films" aria-haspopup="dialog">
+      <img loading="lazy" width="1280" height="800" src="assets/slices/film-b.webp" alt="Heavy atoms in the interior of a PEDOT:Tos and PTHF film">
+      <span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg>Compare films</span></button>
+    <button class="see-model" data-model="pedot" aria-label="Rotate local selection" aria-haspopup="dialog"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 1.6 9 5.2v10.4l-9 5.2-9-5.2V6.8zm0 10.4L3 6.8m9 5.2 9-5.2M12 12v10"/></svg>Rotate structure</button>
+    </div></div>
+    <div class="essay"><div class="eyebrow">Ongoing · Organic electrochemical transistors</div>
+    <h3>Why can the same gate voltage produce two different currents?</h3>
+    <p>When the gate voltage of an organic electrochemical transistor sweeps up and then back down, the current can follow different paths. What does the polymer retain from the first sweep?</p>
+    <p>I use atomistic simulations to track ions as they cross the boundary between water and a polymer film. I want to understand how long they stay near conducting chains and how changes in chain packing affect the paths available to electronic charges.</p>
+    <div class="links"><button class="under" data-model="pedot" data-film aria-haspopup="dialog">Film time-lapse</button><button class="under" data-gallery="poster" aria-haspopup="dialog">ACS poster snapshots</button><a href="https://meetings-archive.aps.org/smt/2026/mar-f68/4/">APS talk</a><a href="wiki.html#channel">CHANNEL</a></div></div></article>
+    <section id="coordination" class="coordination"><div class="essay">
+<div class="eyebrow">Ion coordination · DFT</div>
+<h3>What surrounds a sodium ion?</h3>
+<p>In a crown ether, the oxygen atoms belong to a single ring. In water, each molecule can move independently. I use electronic structure calculations to ask how these different environments accommodate Na⁺.</p>
+<p class="method">Rotate each optimized cluster to see how the oxygen atoms surround the ion.</p></div>
+<div class="ion-views"><button data-model="crown" aria-haspopup="dialog" aria-label="Rotate Na⁺ and 15-crown-5">
+    <img src="assets/slices/crown.webp" alt="Na⁺ and 15-crown-5" width="1152" height="864" loading="lazy">
+    <span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 1.6 9 5.2v10.4l-9 5.2-9-5.2V6.8zm0 10.4L3 6.8m9 5.2 9-5.2M12 12v10"/></svg>Na⁺ and 15-crown-5</span><small>Ether coordination</small></button><button data-model="aqua" aria-haspopup="dialog" aria-label="Rotate Hydrated Na⁺">
+    <img src="assets/slices/aqua.webp" alt="Hydrated Na⁺" width="1152" height="864" loading="lazy">
+    <span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 1.6 9 5.2v10.4l-9 5.2-9-5.2V6.8zm0 10.4L3 6.8m9 5.2 9-5.2M12 12v10"/></svg>Hydrated Na⁺</span><small>Water coordination</small></button></div></section>
+    <article id="networks" class="project"><div class="project-side"><h2>Dynamic networks</h2><div class="section-figure">
+    <button class="scan" data-gallery="networks" aria-label="Compare networks" aria-haspopup="dialog">
+      <img loading="lazy" width="1280" height="800" src="assets/slices/networkhalfA.webp" alt="A and B sites along vitrimer backbones">
+      <span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg>Compare networks</span></button>
+    <button class="see-model" data-model="vitrimer" aria-label="Rotate five chains" aria-haspopup="dialog"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 1.6 9 5.2v10.4l-9 5.2-9-5.2V6.8zm0 10.4L3 6.8m9 5.2 9-5.2M12 12v10"/></svg>Rotate structure</button>
+    </div></div>
+    <div class="essay"><div class="eyebrow">Ongoing · Vitrimers</div>
+    <h3>When a bond changes partners, how far does its chain move?</h3>
+    <p>A chain in a vitrimer can exchange a bond and still find itself surrounded by the same neighbors. Which exchanges help it leave that neighborhood?</p>
+    <p>I follow individual chains through successive exchanges and compare the motion of their backbones with the changing pattern of bonds. I am interested in how the placement and relative abundance of reactive groups influence that motion.</p>
+    <div class="links"><a href="wiki.html#pair-style-swas">Bond exchange model</a></div></div></article>
+    <article id="nanocomposites" class="project"><div class="project-side"><h2>Crystallization</h2><div class="section-figure">
+    <button class="scan" data-gallery="cooling" aria-label="Compare snapshots" aria-haspopup="dialog">
+      <img loading="lazy" width="1280" height="800" src="assets/slices/pva-cooled.webp" alt="PVA chains and gold-colored nanorods">
+      <span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg>Compare snapshots</span></button>
+    <button class="see-model" data-model="pva" aria-label="Rotate selected chains and rods" aria-haspopup="dialog"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 1.6 9 5.2v10.4l-9 5.2-9-5.2V6.8zm0 10.4L3 6.8m9 5.2 9-5.2M12 12v10"/></svg>Rotate structure</button>
+    </div></div>
+    <div class="essay"><div class="eyebrow">Ongoing · Polymer nanocomposites</div>
+    <h3>When chains line up around a rod, have they started to crystallize?</h3>
+    <p>Stretching a polymer melt can align many chains at once. Once the load is released, some segments may relax while others pack into ordered regions.</p>
+    <p>I simulate cooling and stretching in melts containing nanorods. By tracking local alignment, the arrangement of neighboring chains and the lifetime of ordered regions, I ask where the first crystals form and what role the rod surface plays.</p>
+    <div class="links"><a href="wiki.html#impact">IMPACT analysis software</a></div></div></article>
+    <article id="percolation" class="project"><div class="project-side"><h2>Percolation</h2>
+    <button class="plate" data-gallery="rods22" aria-haspopup="dialog"><img src="assets/figures/rods22-fig3.jpeg" width="1835" height="362" loading="lazy" alt="Nanorod connectivity as sphere diameter increases. Purple rods form the largest connected cluster. Pale blue spheres are insulating particles. Sphere diameter increases from left to right."><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg>Fig. 3 · Nanorod connectivity as sphere diameter increases</span></button><button class="plate" data-gallery="rods20" aria-haspopup="dialog"><img src="assets/figures/rods20-fig11.jpeg" width="1777" height="315" loading="lazy" alt="Nanorod clusters under shear. Shear rate increases from left to right. Red and blue distinguish long and short rods in the largest cluster at a rod volume fraction of 4% and a polydispersity index of 1.98."><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg>Fig. 11 · Nanorod clusters under shear</span></button></div><div class="essay">
+    <div class="eyebrow">Published research · 2020 and 2022</div><h3>What lets conductive rods span a polymer?</h3>
+    <p>We found that at rest, a broader distribution of rod aspect ratios lowered the rod concentration needed for a connected path. Longer rods could bridge more neighbors. Under shear, alignment could interrupt paths across the flow direction.</p>
+    <p>We then added insulating spheres. Smaller spheres made spanning paths more likely in the systems we studied. A connected path is a geometric condition. Its electrical resistance also depends on the contacts between rods.</p>
+    <div class="links"><a href="publications.html#percolation-polydisperse-nanorods-2020">Rod length distributions</a><a href="publications.html#nanorods-nanospheres-2022">Insulating spheres</a></div></div></article></div><dialog id="model" aria-labelledby="model-title"><button class="plain close" aria-label="Close model" data-close><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+<div class="eyebrow" id="model-type"></div><h2 id="model-title">Molecular dynamics</h2>
+<p id="instructions">Drag the structure or use the arrow keys to rotate it.</p>
+<div class="spin-stage">
+<img tabindex="0" id="spin" alt="Molecular configuration" draggable="false" width="864" height="600">
+<video id="film" controls playsinline muted hidden preload="none" aria-label="Molecular dynamics time-lapse of a hydrated polymer film">
+<source src="assets/film.mp4" type="video/mp4"><source src="assets/film.webm" type="video/webm"></video></div>
+<div class="scrubbing" id="rotation"><input id="pose" aria-label="Rotate structure" type="range" min="0" max="23" value="0"><button id="spin-reset"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9A8.6 8.6 0 1 1 5 17M4 4v5h5"/></svg>Reset</button></div>
+<div class="choose" id="switch-model"><button data-movie="no" aria-pressed="true">Rotate</button><button data-movie="yes" aria-pressed="false">Time-lapse</button></div>
+<p class="note" id="model-note"></p></dialog><dialog class="gallery" id="g-rods22" aria-label="Journal figures from 2022"><button class="plain close" aria-label="Close figures" data-close><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    <div class="eyebrow">Wu et al. · 2022</div><div class="choose"><button data-set="0" aria-pressed="true">Fig. 3</button><button data-set="1" aria-pressed="false">Fig. 7</button></div>
+    <figure data-panel="0" ><h3>Nanorod connectivity as sphere diameter increases</h3>
+        <a href="assets/figures/rods22-fig3.jpeg" target="_blank" rel="noopener" title="Open full-resolution image"><img src="assets/figures/rods22-fig3.jpeg" width="1835" height="362" loading="lazy" alt="Nanorod connectivity as sphere diameter increases. Purple rods form the largest connected cluster. Pale blue spheres are insulating particles. Sphere diameter increases from left to right."></a>
+        <figcaption>Purple rods form the largest connected cluster. Pale blue spheres are insulating particles. Sphere diameter increases from left to right. <a class="under" href="assets/figures/rods22-fig3.jpeg" target="_blank" rel="noopener">Full size</a></figcaption></figure><figure data-panel="1" hidden><h3>Connected rods in seven composite systems</h3>
+        <a href="assets/figures/rods22-fig7.jpeg" target="_blank" rel="noopener" title="Open full-resolution image"><img src="assets/figures/rods22-fig7.jpeg" width="1423" height="437" loading="lazy" alt="Connected rods in seven composite systems. The same seven systems appear with the insulating spheres visible above and hidden below."></a>
+        <figcaption>The same seven systems appear with the insulating spheres visible above and hidden below. <a class="under" href="assets/figures/rods22-fig7.jpeg" target="_blank" rel="noopener">Full size</a></figcaption></figure><p><em>Composites Science and Technology</em> 229, 109694 · <a class="under" href="https://doi.org/10.1016/j.compscitech.2022.109694">10.1016/j.compscitech.2022.109694</a></p></dialog><dialog class="gallery" id="g-rods20" aria-label="Journal figures from 2020"><button class="plain close" aria-label="Close figures" data-close><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    <div class="eyebrow">Wu et al. · 2020</div><div class="choose"><button data-set="0" aria-pressed="true">Fig. 11</button><button data-set="1" aria-pressed="false">Fig. 6</button></div>
+    <figure data-panel="0" ><h3>Nanorod clusters under shear</h3>
+        <a href="assets/figures/rods20-fig11.jpeg" target="_blank" rel="noopener" title="Open full-resolution image"><img src="assets/figures/rods20-fig11.jpeg" width="1777" height="315" loading="lazy" alt="Nanorod clusters under shear. Shear rate increases from left to right. Red and blue distinguish long and short rods in the largest cluster at a rod volume fraction of 4% and a polydispersity index of 1.98."></a>
+        <figcaption>Shear rate increases from left to right. Red and blue distinguish long and short rods in the largest cluster at a rod volume fraction of 4% and a polydispersity index of 1.98. <a class="under" href="assets/figures/rods20-fig11.jpeg" target="_blank" rel="noopener">Full size</a></figcaption></figure><figure data-panel="1" hidden><h3>Rod aspect ratio and connectivity</h3>
+        <a href="assets/figures/rods20-fig6.jpeg" target="_blank" rel="noopener" title="Open full-resolution image"><img src="assets/figures/rods20-fig6.jpeg" width="1416" height="1702" loading="lazy" alt="Rod aspect ratio and connectivity. Each row shows a different aspect ratio distribution. The columns compare rod volume fractions. Long rods are red and short rods are blue."></a>
+        <figcaption>Each row shows a different aspect ratio distribution. The columns compare rod volume fractions. Long rods are red and short rods are blue. <a class="under" href="assets/figures/rods20-fig6.jpeg" target="_blank" rel="noopener">Full size</a></figcaption></figure><p><em>Composites Science and Technology</em> 196, 108208 · <a class="under" href="https://doi.org/10.1016/j.compscitech.2020.108208">10.1016/j.compscitech.2020.108208</a></p></dialog><dialog class="gallery" id="g-poster" aria-label="ACS Fall 2026 poster snapshots"><button class="plain close" aria-label="Close poster" data-close><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+<div class="eyebrow">ACS Fall 2026 · Poster</div><h3>Hydrated polymer films</h3>
+<span class="slabs"><span><img src="assets/figures/posterfinal-36.jpeg" width="164" height="596" alt="Hydrated film · PEDOT:Tos" loading="lazy">PEDOT:Tos</span><span><img src="assets/figures/posterfinal-39.jpeg" width="164" height="596" alt="Hydrated film · Blend B" loading="lazy">Blend B</span><span><img src="assets/figures/posterfinal-38.jpeg" width="164" height="596" alt="Hydrated film · Blend D" loading="lazy">Blend D</span><span><img src="assets/figures/posterfinal-37.jpeg" width="164" height="596" alt="Hydrated film · Blend E" loading="lazy">Blend E</span></span><p>The original poster shows simulation cells with increasing PTHF content from left to right.</p>
+<p>H. Wu, J. K. Whitmer and B. D. Paulsen · <a class="under" href="https://acs.digitellinc.com/b/sp/haoyu-wu-448780">Conference presentation</a></p></dialog><dialog class="comparison" id="g-films" aria-labelledby="films-title"><button class="plain close" aria-label="Close comparison" data-close><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    <div class="eyebrow">Atomistic MD</div><h2 id="films-title">Inside hydrated polymer films</h2>
+    <div class="pairs"><figure><figcaption><select aria-label="Film composition, sample 1" data-compare><option value="film-neat" >PEDOT:Tos</option><option value="film-a" >Blend A</option><option value="film-b" selected>Blend B</option><option value="film-c" >Blend C</option><option value="film-d" >Blend D</option><option value="film-e" >Blend E</option></select></figcaption>
+        <a href="assets/slices/film-b.webp" target="_blank" rel="noopener" title="Open full-size image" aria-label="Enlarge Blend B">
+        <img width="1280" height="800" loading="lazy" src="assets/slices/film-b.webp" alt="Heavy atoms in the interior of a PEDOT:Tos and PTHF film · Blend B">
+        </a></figure><figure><figcaption><select aria-label="Film composition, sample 2" data-compare><option value="film-neat" >PEDOT:Tos</option><option value="film-a" >Blend A</option><option value="film-b" >Blend B</option><option value="film-c" >Blend C</option><option value="film-d" selected>Blend D</option><option value="film-e" >Blend E</option></select></figcaption>
+        <a href="assets/slices/film-d.webp" target="_blank" rel="noopener" title="Open full-size image" aria-label="Enlarge Blend D">
+        <img width="1280" height="800" loading="lazy" src="assets/slices/film-d.webp" alt="Heavy atoms in the interior of a PEDOT:Tos and PTHF film · Blend D">
+        </a></figure></div>
+    <div class="key"><span><i style="--chip:#174688"></i>PEDOT</span><span><i style="--chip:#168890"></i>PTHF</span><span><i style="--chip:#d98a12"></i>Tos⁻</span></div>
+    <p>Compare PEDOT:Tos with films containing increasing amounts of PTHF, from blend A to E. Each view shows the film interior at the same magnification. Water, salt and hydrogen atoms are hidden.</p></dialog><dialog class="comparison" id="g-networks" aria-labelledby="networks-title"><button class="plain close" aria-label="Close comparison" data-close><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    <div class="eyebrow">Coarse-grained MD</div><h2 id="networks-title">Where are the reactive sites?</h2>
+    <div class="pairs"><figure><figcaption><strong>A and B on separate chains</strong></figcaption>
+        <a href="assets/slices/networkhalfA.webp" target="_blank" rel="noopener" title="Open full-size image" aria-label="Enlarge A and B on separate chains">
+        <img width="1280" height="800" loading="lazy" src="assets/slices/networkhalfA.webp" alt="A and B sites along vitrimer backbones · A and B on separate chains">
+        </a></figure><figure><figcaption><strong>A and B can share a chain</strong></figcaption>
+        <a href="assets/slices/networkrandA.webp" target="_blank" rel="noopener" title="Open full-size image" aria-label="Enlarge A and B can share a chain">
+        <img width="1280" height="800" loading="lazy" src="assets/slices/networkrandA.webp" alt="A and B sites along vitrimer backbones · A and B can share a chain">
+        </a></figure></div>
+    <div class="key"><span><i style="--chip:#d98a12"></i>A site</span><span><i style="--chip:#c03328"></i>B site</span><span><i style="--chip:#6784a0"></i>Backbone</span></div>
+    <p>The colors identify the two types of reactive sites. Only backbone bonds are drawn, so you can follow the placement of sites along each chain.</p></dialog><dialog class="comparison" id="g-cooling" aria-labelledby="cooling-title"><button class="plain close" aria-label="Close comparison" data-close><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    <div class="eyebrow">Coarse-grained MD</div><h2 id="cooling-title">How does the melt pack as it cools?</h2>
+    <div class="pairs"><figure><figcaption><strong>Before cooling</strong></figcaption>
+        <a href="assets/slices/pva-hot.webp" target="_blank" rel="noopener" title="Open full-size image" aria-label="Enlarge Before cooling">
+        <img width="1280" height="800" loading="lazy" src="assets/slices/pva-hot.webp" alt="PVA chains and gold-colored nanorods · Before cooling">
+        </a></figure><figure><figcaption><strong>After cooling</strong></figcaption>
+        <a href="assets/slices/pva-cooled.webp" target="_blank" rel="noopener" title="Open full-size image" aria-label="Enlarge After cooling">
+        <img width="1280" height="800" loading="lazy" src="assets/slices/pva-cooled.webp" alt="PVA chains and gold-colored nanorods · After cooling">
+        </a></figure></div>
+    <div class="key"><span><i style="--chip:#d98a12"></i>Nanorods</span><span><i style="--chip:#347b9d"></i>PVA chains</span></div>
+    <p>Both views show the center of the same sample before and after cooling. The colors distinguish chains and rods. They do not indicate crystalline order.</p></dialog></main><footer><div class="wrap foot"><div><strong>Haoyu Wu</strong><span>University of Notre Dame</span></div><div><a href="https://github.com/haoyuwu97">GitHub</a><a href="about.html#contact-info" data-contact>Contact</a></div></div></footer>
+<dialog id="contact" aria-labelledby="contact-title"><button class="plain close" aria-label="Close contact" data-close><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button><h2 id="contact-title">Contact</h2><p>Haoyu Wu<br>Department of Chemical &amp; Biomolecular Engineering<br>University of Notre Dame</p><div class="addresses"><div class="email"><div><span>University</span><a class="under" href="mailto:hwu24@nd.edu">hwu24@nd.edu</a></div><button class="plain" data-copy="hwu24@nd.edu" aria-label="Copy university email address" title="Copy university email address"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8h13v13H8ZM16 5V3H3v13h2"/></svg></button></div><div class="email"><div><span>Personal</span><a class="under" href="mailto:haoyuwu1997@gmail.com">haoyuwu1997@gmail.com</a></div><button class="plain" data-copy="haoyuwu1997@gmail.com" aria-label="Copy personal email address" title="Copy personal email address"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8h13v13H8ZM16 5V3H3v13h2"/></svg></button></div></div><a class="under" href="https://www.linkedin.com/in/haoyu-wu-439bba323">LinkedIn</a></dialog>
+<div id="notice" role="status"></div></body></html>
