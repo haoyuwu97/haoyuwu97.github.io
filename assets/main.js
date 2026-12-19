@@ -22,6 +22,14 @@
    if(!by('contact').showModal||ev.ctrlKey||ev.metaKey)return;
    ev.preventDefault();by('contact').showModal()
  });
+ if(by('contact-info')){
+   const contact=by('contact');
+   function showContactFromLink(){
+     if(location.hash==='#contact-info'&&!contact.open)contact.showModal?.();
+   }
+   showContactFromLink();
+   window.addEventListener('hashchange',showContactFromLink);
+ }
  document.querySelectorAll('dialog').forEach(d=>{
    d.querySelector('[data-close]').onclick=()=>d.close();
    d.addEventListener('click',ev=>{if(ev.target===d){const r=d.getBoundingClientRect();if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)d.close()}})
